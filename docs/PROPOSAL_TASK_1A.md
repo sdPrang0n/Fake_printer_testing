@@ -4,7 +4,7 @@
 **Student:** Sukanta Debnath ([@sdPrang0n](https://github.com/sdPrang0n)) · Project 04, Team 04 — Lead Developer & Systems Architect  
 **Academic Supervisor:** Isuru · **Client:** AI IT-support platform vendor (de-identified) · **Date:** November 2026
 
-> Submission files: [`docs/Sukanta_Debnath_Task_1A_Proposal.docx`](Sukanta_Debnath_Task_1A_Proposal.docx) · [`docs/Sukanta_Debnath_Task_1A_Proposal.pdf`](Sukanta_Debnath_Task_1A_Proposal.pdf)  
+> Submission files: [`docs/Sukanta_Task1A_PP.docx`](Sukanta_Task1A_PP.docx) · [`docs/Sukanta_Task1A_PP.pdf`](Sukanta_Task1A_PP.pdf)  
 > Word count (excluding title page, contents, tables, captions, figure and references): **1,485** (limit 1,500 ± 10%).
 
 ## Executive Summary
