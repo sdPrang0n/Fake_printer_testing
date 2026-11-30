@@ -29,7 +29,30 @@
 
 ---
 
-### 2. Professional Identity & Project Role (CLO 4, CLO 5)
+### 2. Personal Weekly Work Log & Estimated Hours (Initial Submission)
+**Prompt / Topic:** *Keep a personal weekly log of the hours you work on this capstone project as an accurate guide to estimate the time you spent. E.g.1: If your initial submission is the start of week 4, how many hours have you spent on actual project related work so far? (I.e. Research, the proposal, client meetings and team meetings etc.) E.g. 2: If this is your midpoint submission, how many additional hours have you spent on the project since your last journal submission?*
+
+**Total Estimated Hours Spent to Date (Start of Week 4):** **36 Hours** (Average: ~9–10 hours per week)
+
+**Weekly Breakdown Table:**
+| Week / Period | Hours Spent | Key Activities & Contributions | Deliverable / Milestone Output |
+| :--- | :---: | :--- | :--- |
+| **Week 1: Project Onboarding & Problem Scoping** | 9 hrs | Initial review of client problem brief; deconstructing the autonomous AI Support Platform use case; team formation and initial role definitions. | Problem statement defined; initial scope outline. |
+| **Week 2: Requirements Analysis & Governance Setup** | 10 hrs | Rigorous analysis of course spreadsheet (`SCI700-701 TRI - Project Details (2).xlsx`, Sheet 6); mapping 12 deliverables and 7 requirements; drafting and formalizing the 2-member Team Charter with Academic Supervisor Isuru; configuring GitHub Project #1 Kanban board. | `REQUIREMENTS.md`, `FAULT_LIBRARY.md`, `Team_Charter_Team04.docx`, GitHub Kanban board. |
+| **Week 3: Deep Technical Research & Proposal Drafting** | 12 hrs | In-depth technical standards research (RFC 3805 SNMP Printer MIB, RFC 2790, TCP port 9100 socket listening, Windows 11 `spoolsv.exe` spooler mechanics); drafting the comprehensive Task 1A Project Proposal across all 6 required sections; conducting stakeholder power/interest analysis. | Draft Task 1A Proposal (`PROPOSAL_TASK_1A.md`), architectural trade-off analysis. |
+| **Week 4 (To Date): Proposal Refinement & Submission Packaging** | 5 hrs | Reviewing proposal against rubric; calibration of word count (< 1,500 words); drafting Executive Overview and Table of Contents; compiling Word `.docx` formatting; preparing personal governance journal responses. | Final `Sukanta_Debnath_Task_1A_Proposal.docx` (1,387 words), `docs/JOURNAL_TASK_1A.md`. |
+| **Total Cumulative Hours** | **36 hrs** | **Aligned with Masters Level 9 course workload expectations (~10 hrs/week for a 12-credit point capstone unit).** | Initial Project Proposal & Journal Submission Complete. |
+
+**Form Response / Narrative Summary:**
+> "As of the initial Task 1A submission (start of Week 4), I have logged **36 hours** of dedicated, project-related work (averaging approximately 9 to 10 hours per week). My time investment is partitioned as follows:
+> - **Client Requirements & Scope Analysis (8 hrs):** Deconstructed the client problem statement, mapped the 12 Statement of Work deliverables, and aligned system boundaries to prevent scope creep.
+> - **Technical Standards & Architecture Research (10 hrs):** Investigated RFC 3805 / RFC 2790 SNMP MIB structures, network socket listeners (TCP 9100), and Windows 11 Print Spooler (`spoolsv.exe`) fault injection mechanisms.
+> - **Project Governance & Team Collaboration (6 hrs):** Established our formal 2-member Team Charter, agreed upon Microsoft Teams communication protocols (24h response SLA), configured the GitHub Project #1 Kanban board, and held supervisor syncs with Isuru.
+> - **Proposal Drafting, Word Calibration & Journaling (12 hrs):** Authored the Task 1A Individual Proposal, integrated the Executive Overview and Table of Contents, compacted the text to 1,387 words, and compiled this personal governance journal reflection."
+
+---
+
+### 3. Professional Identity & Project Role (CLO 4, CLO 5)
 **Prompt / Topic:** *Describe your professional identity, your specific role in the project team, and the technical governance you will exercise.*
 
 **Response:**
@@ -41,7 +64,7 @@
 
 ---
 
-### 3. Personal Governance & Working Agreements (CLO 1, CLO 2, CLO 5)
+### 4. Personal Governance & Working Agreements (CLO 1, CLO 2, CLO 5)
 **Prompt / Topic:** *Explain the framework of personal governance, accountability, and conflict resolution you have established with your team and supervisor.*
 
 **Response:**
@@ -53,7 +76,7 @@
 
 ---
 
-### 4. Generative AI Disclosure Plan (Academic Integrity & Ethical Governance)
+### 5. Generative AI Disclosure Plan (Academic Integrity & Ethical Governance)
 **Prompt / Topic:** *Detail your Generative AI Disclosure Plan, explaining how AI tools are used ethically, within guidelines, and ensuring client confidentiality.*
 
 **Response:**
@@ -69,7 +92,7 @@
 
 ---
 
-### 5. Future Career Planning & Skill Alignment (CLO 4, CLO 5)
+### 6. Future Career Planning & Skill Alignment (CLO 4, CLO 5)
 **Prompt / Topic:** *Reflect on how this capstone project connects to your future career goals and professional development plan.*
 
 **Response:**
