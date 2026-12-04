@@ -1,31 +1,33 @@
 # 📋 Project Kanban Board
 
-> **Project:** Fake Printer for Testing Event Management and AI Support Application  
+> **Project:** Fake Printer & IP Device Lab *(Project 04: Fake Printer for Testing Event Management and AI Support Application)*  
 > **Course:** SCI 700 / SCI 701  
-> **The Goal:** Build a safe virtual printer and computer troubleshooting environment on a Debian/Ubuntu host and Windows 11 VM to safely and repeatably demonstrate an AI-powered IT support platform.  
-> **Tags:** `SNMP` | `Simulation` | `Windows`  
-> **Timeline:** 12-Week Iterative Project  
+> **Client:** Systematech Solutions (Partner Contact: Brett Moffett)  
+> **The Goal:** Build a safe, repeatable virtual printer and IP device lab (Group A: Device Simulator, Group B: Hyper-V Lab Platform & Pode UI, Group C: Faults & Pester Verification) to test Systematech Solutions' diagnostic tool.  
+> **Tags:** `SNMP` | `Simulation` | `Windows` | `Hyper-V` | `PowerShell`  
+> **Timeline:** 12-Week Trimester / 6-Week Core Build Cycle  
 > **🔗 Live GitHub Board:** [https://github.com/users/sdPrang0n/projects/1](https://github.com/users/sdPrang0n/projects/1)  
-> **Current Status:** 🟡 **Week 2 (In Progress)**
+> **Current Status:** 🟡 **Week 3 / Task 1B Group Proposal Alignment (In Progress)**
 
 ---
 
 ## 👥 Project Team & Supervision (Team 04)
 
-- **Project Supervisor:** **Isuru** (Course / Academic Supervisor)
+- **Academic Facilitators:** **Isuru Dharmadasa Mahagani Arachchige** (Primary Supervisor), **Mufthi Thanzeel**, **Wasif Husain**
 
-| Member | GitHub Handle | Charter Role | Primary Deliverables |
+| Member | GitHub / ID | Charter Role & Workstream | Primary Deliverables |
 | :--- | :--- | :--- | :--- |
-| **Sukanta Debnath** | [@sdPrang0n](https://github.com/sdPrang0n) | Lead Developer & Systems Architect | Simulation Host (Debian/Ubuntu), Virtual Printer Device, SNMP Agent & Trap Generator, Reset/Restore Mechanism |
-| **Team Member 2** | *(TBD)* | Endpoint & Interface Developer | Windows 11 Endpoint Fault Agent, Scenario Engine, Web Control Interface, State Monitoring & Logging |
+| **Sukanta Debnath** | [@sdPrang0n](https://github.com/sdPrang0n) | **Group A — Device Simulator Lead** | Containerised/virtual printers (`TCP 9100`), `RFC 3805`/`2790` SNMP agent, YAML device profiles, simulator REST API |
+| **Atharva Gangal** | `1206469` | **Group B — Lab Platform Lead** | Hyper-V VM & print server provisioning, automated checkpoint reset/restore, **Pode** web control panel & REST API |
+| **Preyanshi Bhaveshbhai Patel** | [@preyanshi026](https://github.com/preyanshi026) / `1211619` | **Group C — Faults & Verification Lead** | JSON scenario catalogue (20+ scenarios), Windows fault injectors, **Pester** verification suite (JUnit XML + JSON), QA & docs |
 
 ---
 
 ## 📌 Board Status
 
-| 📋 To Do (Backlog) | ⚙️ In Progress (Week 2) | ✅ Done (Week 1) |
+| 📋 To Do (Backlog) | ⚙️ In Progress (Task 1B / Week 3) | ✅ Done (Weeks 1–2 & Task 1A) |
 | :--- | :--- | :--- |
-| **Phase 1: Architecture (Week 3)**<br>• System architecture design & VM topology (Debian/Ubuntu Host + Windows 11 VM)<br>• Component communication & event bus interfaces<br><br>**Phase 2: Emulation & Agents (Weeks 4–6)**<br>• Virtual Printer core listener (Port 9100 / IPP)<br>• SNMP Agent implementation (RFC 3805 Printer MIB)<br>• SNMP Trap Generator (asynchronous trap/inform dispatcher)<br>• Windows 11 Endpoint Fault Agent (controlling key services like `spoolsv.exe`)<br>• State monitoring & logging service<br><br>**Phase 3: Scenario & Control UI (Weeks 7–9)**<br>• Scenario Engine (scriptable test cases for AI support demos)<br>• Reset and Restore Mechanism (1-click clean baseline restore)<br>• Web Control Interface (controlling errors and execution timing)<br><br>| **Phase 4: AI Integration & Deployment (Weeks 10–12)**<br>• AI IT-support tool demo validation suite<br>• Verification against 7 Core Requirements (Repeatability, Realism, Controllability, Isolation, Portability, Observability, Extensibility)<br>• Deployment and Operating Documentation & release package | **Week 2: Fault Library, SNMP Traps & Windows Agent Specs**<br>• Define Printer Fault Library ([FAULT_LIBRARY.md](FAULT_LIBRARY.md)): bad network, toner levels, paper tray status, print cover open<br>• Define SNMP MIB OID mappings & SNMP Trap specifications<br>• Define Windows 11 Endpoint Fault Library (Print Spooler stopped/crashed, stuck queue, driver & port issues)<br>• Specify Reset and Restore procedures for host, printer, and Windows VM | • Git repository initialization<br>• Project definition & requirements specification ([REQUIREMENTS.md](REQUIREMENTS.md))<br>• 12-Week roadmap & deliverable grid finalized<br>• Linked GitHub Project #1 to repository |
+| **Core Build (Weeks 1–6 Build Cycle)**<br>• Group A: Containerised printer + SNMP v1/v2c (`RFC 3805`/`2790`) + REST API + YAML profiles<br>• Group B: Hyper-V idempotent provisioning, print server config, checkpoint revert, Pode panel<br>• Group C: JSON scenario catalogue (20+ scenarios), Windows fault injectors, Pester test suite<br>• Windows SNMP Gate (verify 6+ of 8 error conditions surface on test VM)<br><br>**Final Validation & Handover**<br>• End-to-end automated run (JUnit XML + JSON scoring)<br>• Verification against 7 Core Requirements<br>• Runbooks, Mermaid diagrams, `THIRD_PARTY.md`, `gitleaks` audit | **Task 1B: Group Proposal & Contract Lock**<br>• Merge 3 Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi`) into unified Group Proposal<br>• Lock Group A / B / C interface contracts (adapter contract, results schema, OpenAPI 3.1 control API)<br>• Confirm Systematech Solutions prerequisites with Brett Moffett (Hyper-V host, isolated switch, IP block) | • Git repository initialization & GitHub Project #1 setup<br>• Requirements & Fault Library specs ([REQUIREMENTS.md](REQUIREMENTS.md), [FAULT_LIBRARY.md](FAULT_LIBRARY.md))<br>• **Task 1A Individual Proposals uploaded** for all 3 members in `docs/`<br>• Task 1A Journal & 36-hour weekly log ([docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md))<br>• Team Charter updated for 3-member Team 04 ([TEAM_CHARTER.md](TEAM_CHARTER.md)) |
 
 ---
 
