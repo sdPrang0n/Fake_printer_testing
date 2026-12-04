@@ -1,18 +1,16 @@
-# Fake Printer for Testing Event Management and AI Support Application
+# Fake Printer & IP Device Lab *(Project 04)*
 
 [![Course](https://img.shields.io/badge/Course-SCI700%20%2F%20SCI701-blue)](https://github.com/sdPrang0n/Fake_printer_testing)
-[![Tags](https://img.shields.io/badge/Tags-SNMP%20%7C%20Simulation%20%7C%20Windows-blue)](https://github.com/sdPrang0n/Fake_printer_testing)
+[![Tags](https://img.shields.io/badge/Tags-SNMP%20%7C%20Simulation%20%7C%20Windows%20%7C%20Hyper--V-blue)](https://github.com/sdPrang0n/Fake_printer_testing)
 [![Project Board](https://img.shields.io/badge/Kanban-GitHub%20Project%20%231-brightgreen)](https://github.com/users/sdPrang0n/projects/1)
-[![Current Status](https://img.shields.io/badge/Status-Week%202%20(In%20Progress)-orange)](KANBAN.md)
+[![Current Status](https://img.shields.io/badge/Status-Task%201B%20Alignment%20(In%20Progress)-orange)](KANBAN.md)
 
 ---
 
 ## 📌 Project Overview
-This project aims to design and develop a **simulated printer and computer troubleshooting environment** that can be used to demonstrate how an **AI-powered IT support platform** identifies and resolves technical problems.
+This project aims to design and develop a **safe, repeatable virtual printer and IP device testing lab** (**Fake Printer & IP Device Lab**) for **Systematech Solutions** (South Australia MSP, Partner Contact: **Brett Moffett**) to evaluate and demonstrate their **PowerShell-based diagnostic / AI IT-support platform**.
 
-The customer already has an AI support platform that can diagnose common IT issues on end-users' computers without a service desk agent having to contact the customer. However, demonstrating its capabilities is difficult because intentionally creating problems on real computers and printers can be risky and difficult to repeat. 
-
-The proposed solution creates a virtual testing environment where technical problems can be **simulated, monitored, and resolved** without affecting real devices.
+Real hardware faults cannot be staged on demand, physical printers consume supplies and suffer mechanical wear, and mocked results do not show how Windows genuinely responds. Our solution creates an isolated virtual lab where faults are **simulated over real network/SNMP interfaces, verified automatically, and reset via checkpoints** without touching production devices.
 
 ---
 
@@ -80,19 +78,24 @@ The system is engineered against seven foundational technical criteria:
 
 ## 👥 Project Team & Supervision (Team 04)
 
-- **Project Supervisor:** **Isuru** (Course / Academic Supervisor)
+- **Industry Client:** **Systematech Solutions** (Partner Contact: **Brett Moffett**)
+- **Academic Facilitators:** **Isuru Dharmadasa Mahagani Arachchige** (Primary Supervisor), **Mufthi Thanzeel**, **Wasif Husain**
 
-| Member | Charter Role | Primary Focus Area |
-| :--- | :--- | :--- |
-| **Sukanta Debnath** ([@sdPrang0n](https://github.com/sdPrang0n)) | **Lead Developer & Systems Architect** | Simulation Host (Debian/Ubuntu), Virtual Printer Device, SNMP Agent & Trap Generator, Reset & Restore Subsystem |
-| **Team Member 2** | **Endpoint & Interface Developer** | Windows 11 Endpoint Fault Agent, Scenario Engine, Web Control Interface, State Monitoring & QA |
+| Member | GitHub / ID | Workstream & Charter Role | Primary Focus Area |
+| :--- | :--- | :--- | :--- |
+| **Sukanta Debnath** | [@sdPrang0n](https://github.com/sdPrang0n) | **Group A — Device Simulator Lead** | Containerised/virtual printers (`TCP 9100`), `RFC 3805`/`2790` SNMP agent, YAML device profiles, simulator REST API, repo admin |
+| **Atharva Gangal** | `1206469` | **Group B — Lab Platform Lead** | Hyper-V VM & print server provisioning, automated checkpoint reset/restore, **Pode** web control panel & REST API |
+| **Preyanshi Bhaveshbhai Patel** | [@preyanshi026](https://github.com/preyanshi026) / `1211619` | **Group C — Faults & Verification Lead** | JSON scenario catalogue (20+ scenarios), Windows fault injectors, **Pester** test suite (JUnit XML + JSON), QA & runbooks |
 
 ---
 
 ## 📊 Project Documents & Kanban
 
 - 🚀 **Live Interactive Board:** [GitHub Project #1](https://github.com/users/sdPrang0n/projects/1)
-- 📝 **Task 1A Project Proposal (Individual):** [PROPOSAL_TASK_1A.md](PROPOSAL_TASK_1A.md) | Word Doc: [`docs/Sukanta_Task1A_PP.docx`](docs/Sukanta_Task1A_PP.docx) | PDF: [`docs/Sukanta_Task1A_PP.pdf`](docs/Sukanta_Task1A_PP.pdf)
+- 📝 **Task 1A Individual Proposals:**
+  - Sukanta Debnath: [PROPOSAL_TASK_1A.md](PROPOSAL_TASK_1A.md) | [`docs/Sukanta_Task1A_PP.docx`](docs/Sukanta_Task1A_PP.docx) | [`docs/Sukanta_Task1A_PP.pdf`](docs/Sukanta_Task1A_PP.pdf)
+  - Atharva Gangal: [`docs/SCI700_Task1A_Proposal_Atharva_Gangal.docx`](docs/SCI700_Task1A_Proposal_Atharva_Gangal.docx)
+  - Preyanshi Patel: [`docs/SCI700_TASK1A_preyanshi.docx`](docs/SCI700_TASK1A_preyanshi.docx)
 - 📔 **Task 1A Initial Journal Guide:** [docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md)
 - 📋 **System Requirements Specification (SRS):** [REQUIREMENTS.md](REQUIREMENTS.md)
 - 📄 **Offline Markdown Board:** [KANBAN.md](KANBAN.md)

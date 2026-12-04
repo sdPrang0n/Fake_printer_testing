@@ -1,11 +1,16 @@
 # 📋 System Requirements Specification (SRS)
 
-> **Project Title:** Fake Printer for Testing Event Management and AI Support Application  
+> **Project Title:** Fake Printer & IP Device Lab *(Project 04: Fake Printer for Testing Event Management and AI Support Application)*  
 > **Course Codes:** SCI 700 / SCI 701 — Industry Project / Capstone  
 > **Institution:** University of the Sunshine Coast (UniSC)  
-> **Team:** Team 04 (2 Members)  
+> **Industry Client:** Systematech Solutions (Partner Contact: Brett Moffett)  
+> **Team:** Team 04 (3 Members: Sukanta Debnath, Atharva Gangal, Preyanshi Bhaveshbhai Patel)  
+> **Academic Facilitators:** Isuru Dharmadasa Mahagani Arachchige, Mufthi Thanzeel, Wasif Husain  
 > **Repository:** [sdPrang0n/Fake_printer_testing](https://github.com/sdPrang0n/Fake_printer_testing)  
-> **Tags:** `SNMP` | `Simulation` | `Windows`
+> **Tags:** `SNMP` | `Simulation` | `Windows` | `Hyper-V` | `PowerShell`
+
+> [!NOTE]
+> **Task 1B Alignment Note:** Following submission of all three individual Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi` in `docs/`), Team 04 is aligning this specification from the initial generic dual-VM baseline toward **Systematech Solutions'** 3-workstream **Hyper-V** architecture (**Group A:** Containerised Device Simulator + SNMP; **Group B:** Hyper-V Lab Platform + Checkpoint Revert + Pode UI; **Group C:** JSON Scenarios + Windows Fault Injectors + Pester Verification). All 12 core deliverables and 7 core requirements below remain mapped across those three workstreams.
 
 ---
 
