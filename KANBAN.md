@@ -37,15 +37,15 @@ Built one step at a time. Each step ships on its own branch and pull request, an
 
 ### ⚙️ Step 1: One fake printer that answers SNMP (In Progress)
 Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%".
-- [ ] **1.1** Create the `simulator/` folder layout (`fake_printer.py`, `profiles/`, `tests/`, `requirements.txt`, `README.md`)
-- [ ] **1.2** Write the YAML printer profile `profiles/hp_m404.yaml` (name, model, serial, toner %, paper tray level, status)
-- [ ] **1.3** Build the SNMP v2c responder (pysnmp, community `public`, UDP port `1161`) with GET, GETNEXT and WALK
-- [ ] **1.4** Answer system info: `sysDescr`, `sysObjectID`, `sysUpTime`, `sysName` (RFC 1213)
-- [ ] **1.5** Answer device and printer status: `hrDeviceStatus`, `hrPrinterStatus` (RFC 2790)
-- [ ] **1.6** Answer toner level: `prtMarkerSuppliesLevel` / `MaxCapacity` / `Description` (RFC 3805)
-- [ ] **1.7** Answer paper tray level: `prtInputCurrentLevel` / `MaxCapacity` (RFC 3805)
-- [ ] **1.8** Automated tests: start the printer, ask every question over real SNMP, check every answer
-- [ ] **1.9** README: install, run and test in 3 commands
+- [x] **1.1** Create the `simulator/` folder layout (`fake_printer.py`, `profiles/`, `tests/`, `requirements.txt`, `README.md`)
+- [x] **1.2** Write the YAML printer profile `profiles/hp_m404.yaml` (name, model, serial, toner %, paper tray level, status)
+- [x] **1.3** Build the SNMP v2c responder (pysnmp, community `public`, UDP port `1161`) with GET, GETNEXT and WALK
+- [x] **1.4** Answer system info: `sysDescr`, `sysObjectID`, `sysUpTime`, `sysName` (RFC 1213)
+- [x] **1.5** Answer device and printer status: `hrDeviceStatus`, `hrPrinterStatus` (RFC 2790)
+- [x] **1.6** Answer toner level: `prtMarkerSuppliesLevel` / `MaxCapacity` / `Description` (RFC 3805)
+- [x] **1.7** Answer paper tray level: `prtInputCurrentLevel` / `MaxCapacity` (RFC 3805)
+- [x] **1.8** Automated tests: start the printer, ask every question over real SNMP, check every answer
+- [x] **1.9** README: install, run and test in 3 commands
 - [ ] **1.10** Open the Step 1 pull request for review
 
 ### 📋 Later steps (To Do)
