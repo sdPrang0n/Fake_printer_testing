@@ -35,7 +35,7 @@
 
 Built one step at a time. Each step ships on its own branch and pull request, and nothing reaches `main` until it is reviewed and merged.
 
-### ⚙️ Step 1: One fake printer that answers SNMP (In Progress)
+### 👀 Step 1: One fake printer that answers SNMP (In Review, PR #1)
 Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%".
 - [x] **1.1** Create the `simulator/` folder layout (`fake_printer.py`, `profiles/`, `tests/`, `requirements.txt`, `README.md`)
 - [x] **1.2** Write the YAML printer profile `profiles/hp_m404.yaml` (name, model, serial, toner %, paper tray level, status)
@@ -46,7 +46,7 @@ Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%"
 - [x] **1.7** Answer paper tray level: `prtInputCurrentLevel` / `MaxCapacity` (RFC 3805)
 - [x] **1.8** Automated tests: start the printer, ask every question over real SNMP, check every answer
 - [x] **1.9** README: install, run and test in 3 commands
-- [ ] **1.10** Open the Step 1 pull request for review
+- [x] **1.10** Open the Step 1 pull request for review ([PR #1](https://github.com/sdPrang0n/Fake_printer_testing/pull/1))
 
 ### 📋 Later steps (To Do)
 - [ ] **Step 2:** Raw print port `TCP 9100` that accepts jobs
