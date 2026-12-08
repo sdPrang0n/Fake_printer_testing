@@ -92,7 +92,8 @@ The system is engineered against seven foundational technical criteria:
 ## 📊 Project Documents & Kanban
 
 - 🚀 **Live Interactive Board:** [GitHub Project #1](https://github.com/users/sdPrang0n/projects/1)
-- 🏆 **Task 1B Final Group Proposal & Governance (30%):** Word Doc: [`docs/Team04_Task1B_Final_Proposal.docx`](docs/Team04_Task1B_Final_Proposal.docx) | PDF: [`docs/Team04_Task1B_Final_Proposal.pdf`](docs/Team04_Task1B_Final_Proposal.pdf)
+- ✅ **Task 1B Final Group Proposal — FINAL SUBMITTED version:** PDF: [`docs/Project4_Task1B_Final_Proposal_SUBMITTED.pdf`](docs/Project4_Task1B_Final_Proposal_SUBMITTED.pdf)
+- 🗂️ **Task 1B earlier drafts (kept for history):** Word Doc: [`docs/Team04_Task1B_Final_Proposal.docx`](docs/Team04_Task1B_Final_Proposal.docx) | PDF: [`docs/Team04_Task1B_Final_Proposal.pdf`](docs/Team04_Task1B_Final_Proposal.pdf)
 - 📝 **Task 1A Individual Proposals:**
   - Sukanta Debnath: [PROPOSAL_TASK_1A.md](PROPOSAL_TASK_1A.md) | [`docs/Sukanta_Task1A_PP.docx`](docs/Sukanta_Task1A_PP.docx) | [`docs/Sukanta_Task1A_PP.pdf`](docs/Sukanta_Task1A_PP.pdf)
   - Atharva Gangal: [`docs/SCI700_Task1A_Proposal_Atharva_Gangal.docx`](docs/SCI700_Task1A_Proposal_Atharva_Gangal.docx)
