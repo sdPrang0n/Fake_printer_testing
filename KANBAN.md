@@ -7,7 +7,8 @@
 > **Tags:** `SNMP` | `Simulation` | `Windows` | `Hyper-V` | `PowerShell`  
 > **Timeline:** 12-Week Trimester / 6-Week Core Build Cycle  
 > **🔗 Live GitHub Board:** [https://github.com/users/sdPrang0n/projects/1](https://github.com/users/sdPrang0n/projects/1)  
-> **Current Status:** 🟡 **Week 3 / Task 1B Group Proposal Alignment (In Progress)**
+> **Current Status:** 🟡 **Task 1B submitted ✅ / Group A Step 1 (fake printer SNMP) in review / Contract lock in progress**  
+> **Last board update:** 8 Dec 2026
 
 ---
 
@@ -25,9 +26,34 @@
 
 ## 📌 Board Status
 
-| 📋 To Do (Backlog) | ⚙️ In Progress (Task 1B / Week 3) | ✅ Done (Weeks 1–2 & Task 1A) |
+| 📋 To Do (Backlog) | ⚙️ In Progress (Task 1B follow-up / Core Build) | ✅ Done (Weeks 1–2, Task 1A & Task 1B) |
 | :--- | :--- | :--- |
-| **Core Build (Weeks 1–6 Build Cycle)**<br>• Group A: Containerised printer + SNMP v1/v2c (`RFC 3805`/`2790`) + REST API + YAML profiles<br>• Group B: Hyper-V idempotent provisioning, print server config, checkpoint revert, Pode panel<br>• Group C: JSON scenario catalogue (20+ scenarios), Windows fault injectors, Pester test suite<br>• Windows SNMP Gate (verify 6+ of 8 error conditions surface on test VM)<br><br>**Final Validation & Handover**<br>• End-to-end automated run (JUnit XML + JSON scoring)<br>• Verification against 7 Core Requirements<br>• Runbooks, Mermaid diagrams, `THIRD_PARTY.md`, `gitleaks` audit | **Task 1B: Group Proposal & Contract Lock**<br>• Merge 3 Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi`) into unified Group Proposal<br>• Lock Group A / B / C interface contracts (adapter contract, results schema, OpenAPI 3.1 control API)<br>• Confirm Systematech Solutions prerequisites with Brett Moffett (Hyper-V host, isolated switch, IP block) | • Git repository initialization & GitHub Project #1 setup<br>• Requirements & Fault Library specs ([REQUIREMENTS.md](REQUIREMENTS.md), [FAULT_LIBRARY.md](FAULT_LIBRARY.md))<br>• **Task 1A Individual Proposals uploaded** for all 3 members in `docs/`<br>• Task 1A Journal & 36-hour weekly log ([docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md))<br>• Team Charter updated for 3-member Team 04 ([TEAM_CHARTER.md](TEAM_CHARTER.md)) |
+| **Core Build (Weeks 1–6 Build Cycle)**<br>• Group A: Containerised printer + SNMP v1/v2c (`RFC 3805`/`2790`) + REST API + YAML profiles<br>• Group B: Hyper-V idempotent provisioning, print server config, checkpoint revert, Pode panel<br>• Group C: JSON scenario catalogue (20+ scenarios), Windows fault injectors, Pester test suite<br>• Windows SNMP Gate (verify 6+ of 8 error conditions surface on test VM)<br><br>**Final Validation & Handover**<br>• End-to-end automated run (JUnit XML + JSON scoring)<br>• Verification against 7 Core Requirements<br>• Runbooks, Mermaid diagrams, `THIRD_PARTY.md`, `gitleaks` audit | **Task 1B: Contract Lock (follow-up)**<br>• Lock Group A / B / C interface contracts (adapter contract, results schema, OpenAPI 3.1 control API)<br>• Confirm Systematech Solutions prerequisites with Brett Moffett (Hyper-V host, isolated switch, IP block)<br><br>**Group A: Fake Printer Simulator**<br>• Step 1: One fake printer that answers SNMP — **in review** ([PR #1](https://github.com/sdPrang0n/Fake_printer_testing/pull/1)) | • Git repository initialization & GitHub Project #1 setup<br>• Requirements & Fault Library specs ([REQUIREMENTS.md](REQUIREMENTS.md), [FAULT_LIBRARY.md](FAULT_LIBRARY.md))<br>• **Task 1A Individual Proposals uploaded** for all 3 members in `docs/`<br>• Task 1A Journal & 36-hour weekly log ([docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md))<br>• Team Charter updated for 3-member Team 04 ([TEAM_CHARTER.md](TEAM_CHARTER.md))<br>• **Task 1B: Merged 3 Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi`) into unified Group Proposal — FINAL SUBMITTED** ([PDF](docs/Project4_Task1B_Final_Proposal_SUBMITTED.pdf), [PR #2](https://github.com/sdPrang0n/Fake_printer_testing/pull/2)) |
+
+---
+
+## 🖨️ Group A Build Sprint: Fake Printer Simulator (Owner: Sukanta)
+
+Built one step at a time. Each step ships on its own branch and pull request, and nothing reaches `main` until it is reviewed and merged.
+
+### 👀 Step 1: One fake printer that answers SNMP (In Review, PR #1)
+Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%".
+- [x] **1.1** Create the `simulator/` folder layout (`fake_printer.py`, `profiles/`, `tests/`, `requirements.txt`, `README.md`)
+- [x] **1.2** Write the YAML printer profile `profiles/hp_m404.yaml` (name, model, serial, toner %, paper tray level, status)
+- [x] **1.3** Build the SNMP v2c responder (pysnmp, community `public`, UDP port `1161`) with GET, GETNEXT and WALK
+- [x] **1.4** Answer system info: `sysDescr`, `sysObjectID`, `sysUpTime`, `sysName` (RFC 1213)
+- [x] **1.5** Answer device and printer status: `hrDeviceStatus`, `hrPrinterStatus` (RFC 2790)
+- [x] **1.6** Answer toner level: `prtMarkerSuppliesLevel` / `MaxCapacity` / `Description` (RFC 3805)
+- [x] **1.7** Answer paper tray level: `prtInputCurrentLevel` / `MaxCapacity` (RFC 3805)
+- [x] **1.8** Automated tests: start the printer, ask every question over real SNMP, check every answer
+- [x] **1.9** README: install, run and test in 3 commands
+- [x] **1.10** Open the Step 1 pull request for review ([PR #1](https://github.com/sdPrang0n/Fake_printer_testing/pull/1))
+
+### 📋 Later steps (To Do)
+- [ ] **Step 2:** Raw print port `TCP 9100` that accepts jobs
+- [ ] **Step 3:** Fault hooks (toner low/empty, paper jam, cover open, offline) driven from the profile
+- [ ] **Step 4:** Run several printers at once from multiple profiles
+- [ ] **Step 5:** Docker image and deployment to the Systematech dev server (port `161`)
 
 ---
 
