@@ -1,0 +1,42 @@
+# Fake printer "character sheet": HP LaserJet Pro M404dn
+#
+# Every value below is what the fake printer reports over SNMP.
+# Change a number, restart the simulator, and the SNMP answers change with it.
+# All values are made up for the lab. None of them belong to a real device.
+
+device:
+  # sysDescr (1.3.6.1.2.1.1.1.0): the one-line "who am I" string
+  sys_descr: "HP LaserJet Pro M404dn, FW 002.2149A, SN PHBQA12345"
+  # sysObjectID (1.3.6.1.2.1.1.2.0): HP's enterprise branch for LaserJets
+  sys_object_id: "1.3.6.1.4.1.11.2.3.9.1"
+  # sysName (1.3.6.1.2.1.1.5.0): the printer's network name
+  name: "LAB-PRN-01"
+  model: "HP LaserJet Pro M404dn"
+  manufacturer: "HP"
+  serial_number: "PHBQA12345"
+  firmware: "002.2149A"
+  location: "Systematech Test Lab"
+  contact: "lab-admin@example.invalid"
+
+snmp:
+  community: "public"   # SNMP v2c read community
+  port: 1161            # 1161 needs no admin rights; real printers use 161
+
+# Overall printer state. One of: idle, printing, warmup, warning, down
+#   idle     -> hrDeviceStatus running(2), hrPrinterStatus idle(3)
+#   printing -> hrDeviceStatus running(2), hrPrinterStatus printing(4)
+#   warmup   -> hrDeviceStatus running(2), hrPrinterStatus warmup(5)
+#   warning  -> hrDeviceStatus warning(3), hrPrinterStatus idle(3)
+#   down     -> hrDeviceStatus down(5),    hrPrinterStatus other(1)
+status: idle
+
+# Consumables (RFC 3805 prtMarkerSuppliesTable). Levels are in percent.
+supplies:
+  - description: "Black Toner Cartridge HP 58A (CF258A)"
+    level_percent: 40
+
+# Paper trays (RFC 3805 prtInputTable). Levels are in sheets.
+input_trays:
+  - name: "Tray 2"
+    max_sheets: 250
+    current_sheets: 180

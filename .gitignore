@@ -11,3 +11,8 @@ __pycache__/
 *.log
 logs/
 output/
+
+# Python environments & test caches
+.venv/
+venv/
+.pytest_cache/
