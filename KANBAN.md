@@ -7,7 +7,8 @@
 > **Tags:** `SNMP` | `Simulation` | `Windows` | `Hyper-V` | `PowerShell`  
 > **Timeline:** 12-Week Trimester / 6-Week Core Build Cycle  
 > **🔗 Live GitHub Board:** [https://github.com/users/sdPrang0n/projects/1](https://github.com/users/sdPrang0n/projects/1)  
-> **Current Status:** 🟡 **Week 3 / Task 1B Group Proposal Alignment (In Progress)**
+> **Current Status:** 🟡 **Task 1B submitted ✅ / Group A Step 1 (fake printer SNMP) in review / Contract lock in progress**  
+> **Last board update:** 11 Dec 2026
 
 ---
 
@@ -25,9 +26,9 @@
 
 ## 📌 Board Status
 
-| 📋 To Do (Backlog) | ⚙️ In Progress (Task 1B / Week 3) | ✅ Done (Weeks 1–2 & Task 1A) |
+| 📋 To Do (Backlog) | ⚙️ In Progress (Task 1B follow-up / Core Build) | ✅ Done (Weeks 1–2, Task 1A & Task 1B) |
 | :--- | :--- | :--- |
-| **Core Build (Weeks 1–6 Build Cycle)**<br>• Group A: Containerised printer + SNMP v1/v2c (`RFC 3805`/`2790`) + REST API + YAML profiles<br>• Group B: Hyper-V idempotent provisioning, print server config, checkpoint revert, Pode panel<br>• Group C: JSON scenario catalogue (20+ scenarios), Windows fault injectors, Pester test suite<br>• Windows SNMP Gate (verify 6+ of 8 error conditions surface on test VM)<br><br>**Final Validation & Handover**<br>• End-to-end automated run (JUnit XML + JSON scoring)<br>• Verification against 7 Core Requirements<br>• Runbooks, Mermaid diagrams, `THIRD_PARTY.md`, `gitleaks` audit | **Task 1B: Group Proposal & Contract Lock**<br>• Merge 3 Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi`) into unified Group Proposal<br>• Lock Group A / B / C interface contracts (adapter contract, results schema, OpenAPI 3.1 control API)<br>• Confirm Systematech Solutions prerequisites with Brett Moffett (Hyper-V host, isolated switch, IP block) | • Git repository initialization & GitHub Project #1 setup<br>• Requirements & Fault Library specs ([REQUIREMENTS.md](REQUIREMENTS.md), [FAULT_LIBRARY.md](FAULT_LIBRARY.md))<br>• **Task 1A Individual Proposals uploaded** for all 3 members in `docs/`<br>• Task 1A Journal & 36-hour weekly log ([docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md))<br>• Team Charter updated for 3-member Team 04 ([TEAM_CHARTER.md](TEAM_CHARTER.md)) |
+| **Core Build (Weeks 1–6 Build Cycle)**<br>• Group A: Containerised printer + SNMP v1/v2c (`RFC 3805`/`2790`) + REST API + YAML profiles<br>• Group B: Hyper-V idempotent provisioning, print server config, checkpoint revert, Pode panel<br>• Group C: JSON scenario catalogue (20+ scenarios), Windows fault injectors, Pester test suite<br>• Windows SNMP Gate (verify 6+ of 8 error conditions surface on test VM)<br><br>**Final Validation & Handover**<br>• End-to-end automated run (JUnit XML + JSON scoring)<br>• Verification against 7 Core Requirements<br>• Runbooks, Mermaid diagrams, `THIRD_PARTY.md`, `gitleaks` audit<br><br>**Detailed backlog (restored from earlier board)**<br>• Virtual Printer core listener (Port 9100 / IPP)<br>• SNMP Agent (RFC 3805 Printer MIB) & SNMP Trap Generator (asynchronous trap/inform dispatcher)<br>• Windows 11 Endpoint Fault Agent (controlling key services like `spoolsv.exe`)<br>• State monitoring & logging service<br>• Scenario Engine (scriptable test cases for AI support demos)<br>• Reset and Restore Mechanism (1-click clean baseline restore)<br>• Web Control Interface (controlling errors and execution timing)<br>• AI IT-support tool demo validation suite | **Task 1B: Contract Lock (follow-up)**<br>• Lock Group A / B / C interface contracts (adapter contract, results schema, OpenAPI 3.1 control API)<br>• Confirm Systematech Solutions prerequisites with Brett Moffett (Hyper-V host, isolated switch, IP block)<br><br>**Week 2 Specs (restored from earlier board)**<br>• Define SNMP MIB OID mappings & SNMP Trap specifications<br>• Define Windows 11 Endpoint Fault Library (Print Spooler stopped/crashed, stuck queue, driver & port issues)<br>• Specify Reset and Restore procedures for host, printer, and Windows VM<br><br>**Group A: Fake Printer Simulator**<br>• Step 1: One fake printer that answers SNMP — **in review** ([PR #1](https://github.com/sdPrang0n/Fake_printer_testing/pull/1)) | • Git repository initialization & GitHub Project #1 setup<br>• 12-Week roadmap & deliverable grid finalized<br>• Requirements & Fault Library specs ([REQUIREMENTS.md](REQUIREMENTS.md), [FAULT_LIBRARY.md](FAULT_LIBRARY.md))<br>• **Task 1A Individual Proposals uploaded** for all 3 members in `docs/`<br>• Task 1A Journal & 36-hour weekly log ([docs/JOURNAL_TASK_1A.md](docs/JOURNAL_TASK_1A.md))<br>• Team Charter updated for 3-member Team 04 ([TEAM_CHARTER.md](TEAM_CHARTER.md))<br>• **Task 1B: Merged 3 Task 1A proposals (`Sukanta`, `Atharva`, `Preyanshi`) into unified Group Proposal — FINAL SUBMITTED** ([PDF](docs/Project4_Task1B_Final_Proposal_SUBMITTED.pdf), [PR #2](https://github.com/sdPrang0n/Fake_printer_testing/pull/2))<br>• Two-page project summary for client feedback (Isuru, 10 Dec) ([PDF](docs/Project4_Project_Summary.pdf), [Word](docs/Project4_Project_Summary.docx)) |
 
 ---
 
@@ -60,7 +61,7 @@ Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%"
 
 ### 🔹 Phase 1: Foundation & Specifications (Weeks 1–3)
 - [x] **Week 1:** Project initialization, requirements gathering, and GitHub Kanban board setup. *(Completed)*
-- [ ] **Week 2:** Fault Library, SNMP Trap Specifications & Windows Endpoint Faults ([FAULT_LIBRARY.md](FAULT_LIBRARY.md)) — Bad network, toner levels, paper tray status, print cover open, SNMP traps, and Windows 11 service stops. *(CURRENT - IN PROGRESS)*
+- [ ] **Week 2:** Fault Library, SNMP Trap Specifications & Windows Endpoint Faults ([FAULT_LIBRARY.md](FAULT_LIBRARY.md)) — Bad network, toner levels, paper tray status, print cover open, SNMP traps, and Windows 11 service stops. *(In progress: Fault Library done; OID/trap specs, Windows faults and reset/restore specs still open)*
 - [ ] **Week 3:** System Architecture Design, VM Topology & Component Interface Specifications (Debian/Ubuntu Host, Windows 11 VM, Web UI, Scenario Engine).
 
 ### 🔹 Phase 2: Emulation, SNMP & Endpoint Agent (Weeks 4–6)
