@@ -3,7 +3,7 @@
 [![Course](https://img.shields.io/badge/Course-SCI700%20%2F%20SCI701-blue)](https://github.com/sdPrang0n/Fake_printer_testing)
 [![Tags](https://img.shields.io/badge/Tags-SNMP%20%7C%20Simulation%20%7C%20Windows%20%7C%20Hyper--V-blue)](https://github.com/sdPrang0n/Fake_printer_testing)
 [![Project Board](https://img.shields.io/badge/Kanban-GitHub%20Project%20%231-brightgreen)](https://github.com/users/sdPrang0n/projects/1)
-[![Current Status](https://img.shields.io/badge/Status-Task%201B%20Alignment%20(In%20Progress)-orange)](KANBAN.md)
+[![Current Status](https://img.shields.io/badge/Status-Group%20A%20Step%201%20Done%20%7C%20Contract%20Lock%20(In%20Progress)-orange)](KANBAN.md)
 
 ---
 
@@ -59,7 +59,7 @@ The system is engineered against seven foundational technical criteria:
 
 - **Phase 1: Foundation & Specifications (Weeks 1–3)**
   - Week 1: Project definition, requirements & GitHub Kanban board setup *(Completed)*
-  - **Week 2: Fault Library Specification, SNMP Trap Taxonomy & Windows PC Faults *(Current - In Progress)***
+  - **Week 2: Fault Library Specification, SNMP Trap Taxonomy & Windows PC Faults *(In progress: Fault Library done; OID/trap specs, Windows faults and reset/restore specs still open)***
   - Week 3: System architecture design, VM environment topology & component interface definitions
 - **Phase 2: Emulation & Agents (Weeks 4–6)**
   - Week 4: Virtual Printer core (Port 9100) & SNMP Agent implementation on Debian/Ubuntu VM
