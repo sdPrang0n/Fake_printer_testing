@@ -48,6 +48,7 @@ Goal: run `snmpwalk` against the simulator and see "HP LaserJet M404, toner 40%"
 - [x] **1.8** Automated tests: start the printer, ask every question over real SNMP, check every answer
 - [x] **1.9** README: install, run and test in 3 commands
 - [x] **1.10** Open the Step 1 pull request for review ([PR #1](https://github.com/sdPrang0n/Fake_printer_testing/pull/1))
+- [x] **1.11** Fix macOS snmpwalk test (accepts unquoted STRING output)
 
 ### 📋 Later steps (To Do)
 - [ ] **Step 2:** Raw print port `TCP 9100` that accepts jobs

@@ -1,6 +1,7 @@
 """Cross-check with the real net-snmp tools (snmpget/snmpwalk), the same ones
 an engineer would use. Skipped automatically if net-snmp is not installed."""
 
+import re
 import shutil
 import subprocess
 
@@ -17,7 +18,8 @@ def run(*args):
 def test_snmpwalk_shows_hp_and_toner(printer):
     out = run("snmpwalk", "-v2c", "-c", "public", "-On", f"127.0.0.1:{printer.port}", "1.3.6.1")
     assert out.returncode == 0, out.stderr
-    assert '.1.3.6.1.2.1.1.1.0 = STRING: "HP LaserJet Pro M404dn' in out.stdout
+    # net-snmp on Linux quotes STRING values; the snmpwalk bundled with macOS does not.
+    assert re.search(r'\.1\.3\.6\.1\.2\.1\.1\.1\.0 = STRING: "?HP LaserJet Pro M404dn', out.stdout), out.stdout
     assert ".1.3.6.1.2.1.43.11.1.1.9.1.1 = INTEGER: 40" in out.stdout
     assert ".1.3.6.1.2.1.43.8.2.1.10.1.1 = INTEGER: 180" in out.stdout
 
